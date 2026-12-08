@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "gw": 14,
- "generated_at": "2026-12-07T19:05:02.949Z",
+ "generated_at": "2026-12-08T18:09:11.457Z",
  "calendar": {
   "gw": 14,
   "gw_finished": true,
@@ -111,7 +111,7 @@
    "code": 60307,
    "team_code": 36,
    "minutes": 1240,
-   "ownership": 48.1,
+   "ownership": 48,
    "xpts_total": 5.573,
    "xpts_prev": 5.573,
    "price_change": 0,
@@ -187,7 +187,7 @@
    "code": 201666,
    "team_code": 4,
    "minutes": 1246,
-   "ownership": 21.3,
+   "ownership": 21.6,
    "xpts_total": 5.485,
    "xpts_prev": 5.485,
    "price_change": 0.1,
@@ -263,7 +263,7 @@
    "code": 494595,
    "team_code": 14,
    "minutes": 1141,
-   "ownership": 33.3,
+   "ownership": 33.5,
    "xpts_total": 5.39,
    "xpts_prev": 5.39,
    "price_change": 0.1,
@@ -339,9 +339,9 @@
    "code": 141746,
    "team_code": 1,
    "minutes": 1170,
-   "ownership": 20.5,
+   "ownership": 20.6,
    "xpts_total": 5.366,
-   "xpts_prev": 5.631,
+   "xpts_prev": 5.366,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.857,
@@ -493,7 +493,7 @@
    "minutes": 1074,
    "ownership": 29,
    "xpts_total": 5.117,
-   "xpts_prev": 5.374,
+   "xpts_prev": 5.117,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1.857,
@@ -569,7 +569,7 @@
    "minutes": 1149,
    "ownership": 3.2,
    "xpts_total": 5.057,
-   "xpts_prev": 5.309,
+   "xpts_prev": 5.057,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.857,
@@ -643,9 +643,9 @@
    "code": 480457,
    "team_code": 9,
    "minutes": 1062,
-   "ownership": 3.8,
+   "ownership": 3.9,
    "xpts_total": 5.007,
-   "xpts_prev": 5.121,
+   "xpts_prev": 5.007,
    "price_change": 0.1,
    "xpts_breakdown": {
     "appearance": 1.909,
@@ -719,9 +719,9 @@
    "code": 201658,
    "team_code": 91,
    "minutes": 1123,
-   "ownership": 38,
+   "ownership": 37.9,
    "xpts_total": 4.778,
-   "xpts_prev": 4.867,
+   "xpts_prev": 4.778,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.909,
@@ -795,7 +795,7 @@
    "code": 465730,
    "team_code": 36,
    "minutes": 1138,
-   "ownership": 52.3,
+   "ownership": 52.4,
    "xpts_total": 4.749,
    "xpts_prev": 4.749,
    "price_change": 0.1,
@@ -873,7 +873,7 @@
    "minutes": 1215,
    "ownership": 24.2,
    "xpts_total": 4.731,
-   "xpts_prev": 4.844,
+   "xpts_prev": 4.731,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.909,
@@ -947,9 +947,9 @@
    "code": 430871,
    "team_code": 1,
    "minutes": 872,
-   "ownership": 5.8,
+   "ownership": 5.9,
    "xpts_total": 4.648,
-   "xpts_prev": 4.801,
+   "xpts_prev": 4.648,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.623,
@@ -1023,9 +1023,9 @@
    "code": 517052,
    "team_code": 7,
    "minutes": 1008,
-   "ownership": 33.4,
+   "ownership": 33.2,
    "xpts_total": 4.503,
-   "xpts_prev": 4.797,
+   "xpts_prev": 4.503,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1.714,
@@ -1099,7 +1099,7 @@
    "code": 177815,
    "team_code": 2,
    "minutes": 1209,
-   "ownership": 24.1,
+   "ownership": 24.3,
    "xpts_total": 4.482,
    "xpts_prev": 4.482,
    "price_change": 0.1,
@@ -1177,7 +1177,7 @@
    "minutes": 959,
    "ownership": 8,
    "xpts_total": 4.476,
-   "xpts_prev": 4.77,
+   "xpts_prev": 4.476,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1.643,
@@ -1397,7 +1397,7 @@
    "code": 444102,
    "team_code": 91,
    "minutes": 1179,
-   "ownership": 31.8,
+   "ownership": 31.7,
    "xpts_total": 4.439,
    "xpts_prev": 4.439,
    "price_change": 0,
@@ -1455,14 +1455,14 @@
    "name": "Gibbs-White",
    "team": "NFO",
    "position": "MID",
-   "price": 7.9,
+   "price": 8,
    "matches_considered": 13,
    "hit_rate": 0.033668414217690346,
    "mean_actions": 4.923076923076923,
    "near_miss_rate": 0,
    "consistency": 0.5531140735601534,
    "defcon_xpts": 0.06733682843538069,
-   "value_per_million": 0.00852364916903553,
+   "value_per_million": 0.008417103554422586,
    "last5_actions": [
     9,
     5,
@@ -1473,10 +1473,10 @@
    "code": 222531,
    "team_code": 17,
    "minutes": 1170,
-   "ownership": 14.1,
+   "ownership": 14.2,
    "xpts_total": 4.426,
-   "xpts_prev": 4.646,
-   "price_change": 0,
+   "xpts_prev": 4.426,
+   "price_change": 0.1,
    "xpts_breakdown": {
     "appearance": 1.857,
     "goals": 0.905,
@@ -1695,7 +1695,7 @@
    "code": 215413,
    "team_code": 11,
    "minutes": 1231,
-   "ownership": 6.9,
+   "ownership": 7,
    "xpts_total": 4.342,
    "xpts_prev": 4.342,
    "price_change": 0,
@@ -1847,9 +1847,9 @@
    "code": 446008,
    "team_code": 1,
    "minutes": 1078,
-   "ownership": 13.3,
+   "ownership": 13.2,
    "xpts_total": 4.238,
-   "xpts_prev": 4.407,
+   "xpts_prev": 4.238,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.766,
@@ -1925,7 +1925,7 @@
    "minutes": 906,
    "ownership": 0.3,
    "xpts_total": 4.235,
-   "xpts_prev": 4.513,
+   "xpts_prev": 4.235,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.643,
@@ -2075,7 +2075,7 @@
    "code": 226597,
    "team_code": 3,
    "minutes": 1260,
-   "ownership": 28.3,
+   "ownership": 28.4,
    "xpts_total": 4.227,
    "xpts_prev": 4.227,
    "price_change": 0,
@@ -2153,7 +2153,7 @@
    "minutes": 1031,
    "ownership": 11.8,
    "xpts_total": 4.21,
-   "xpts_prev": 4.485,
+   "xpts_prev": 4.21,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.786,
@@ -2229,7 +2229,7 @@
    "minutes": 1064,
    "ownership": 4.1,
    "xpts_total": 4.196,
-   "xpts_prev": 4.368,
+   "xpts_prev": 4.196,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1.837,
@@ -2299,7 +2299,7 @@
    "minutes": 1170,
    "ownership": 4.1,
    "xpts_total": 4.154,
-   "xpts_prev": 4.356,
+   "xpts_prev": 4.154,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.857,
@@ -2445,7 +2445,7 @@
    "minutes": 1080,
    "ownership": 2.4,
    "xpts_total": 4.103,
-   "xpts_prev": 4.259,
+   "xpts_prev": 4.103,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.837,
@@ -2519,9 +2519,9 @@
    "code": 184029,
    "team_code": 3,
    "minutes": 1121,
-   "ownership": 14.9,
+   "ownership": 14.8,
    "xpts_total": 4.095,
-   "xpts_prev": 4.186,
+   "xpts_prev": 4.095,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.909,
@@ -2747,9 +2747,9 @@
    "code": 610799,
    "team_code": 36,
    "minutes": 1200,
-   "ownership": 12.1,
+   "ownership": 12.2,
    "xpts_total": 4.02,
-   "xpts_prev": 4.107,
+   "xpts_prev": 4.02,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.909,
@@ -3041,7 +3041,7 @@
    "minutes": 1075,
    "ownership": 1.9,
    "xpts_total": 3.948,
-   "xpts_prev": 4.216,
+   "xpts_prev": 3.948,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.786,
@@ -3117,7 +3117,7 @@
    "minutes": 739,
    "ownership": 9.2,
    "xpts_total": 3.912,
-   "xpts_prev": 4.213,
+   "xpts_prev": 3.912,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.357,
@@ -3193,7 +3193,7 @@
    "minutes": 976,
    "ownership": 5.8,
    "xpts_total": 3.896,
-   "xpts_prev": 4.041,
+   "xpts_prev": 3.896,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.837,
@@ -3269,7 +3269,7 @@
    "minutes": 872,
    "ownership": 3,
    "xpts_total": 3.879,
-   "xpts_prev": 4.138,
+   "xpts_prev": 3.879,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.643,
@@ -3415,7 +3415,7 @@
    "minutes": 843,
    "ownership": 5.6,
    "xpts_total": 3.829,
-   "xpts_prev": 3.959,
+   "xpts_prev": 3.829,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.623,
@@ -3567,7 +3567,7 @@
    "minutes": 1026,
    "ownership": 3.9,
    "xpts_total": 3.793,
-   "xpts_prev": 3.928,
+   "xpts_prev": 3.793,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.837,
@@ -3643,7 +3643,7 @@
    "minutes": 951,
    "ownership": 8.3,
    "xpts_total": 3.776,
-   "xpts_prev": 3.906,
+   "xpts_prev": 3.776,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.623,
@@ -3793,9 +3793,9 @@
    "code": 199798,
    "team_code": 3,
    "minutes": 1001,
-   "ownership": 21.8,
+   "ownership": 21.7,
    "xpts_total": 3.759,
-   "xpts_prev": 4.048,
+   "xpts_prev": 3.759,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.643,
@@ -3871,7 +3871,7 @@
    "minutes": 1170,
    "ownership": 0.7,
    "xpts_total": 3.753,
-   "xpts_prev": 3.938,
+   "xpts_prev": 3.753,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.857,
@@ -3947,7 +3947,7 @@
    "minutes": 1063,
    "ownership": 2,
    "xpts_total": 3.736,
-   "xpts_prev": 3.825,
+   "xpts_prev": 3.736,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1.909,
@@ -4023,7 +4023,7 @@
    "minutes": 1159,
    "ownership": 2.3,
    "xpts_total": 3.73,
-   "xpts_prev": 3.924,
+   "xpts_prev": 3.73,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.857,
@@ -4099,7 +4099,7 @@
    "minutes": 1150,
    "ownership": 1.4,
    "xpts_total": 3.727,
-   "xpts_prev": 3.913,
+   "xpts_prev": 3.727,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.857,
@@ -4251,7 +4251,7 @@
    "minutes": 997,
    "ownership": 1.9,
    "xpts_total": 3.694,
-   "xpts_prev": 3.941,
+   "xpts_prev": 3.694,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.786,
@@ -4395,7 +4395,7 @@
    "code": 244850,
    "team_code": 8,
    "minutes": 1240,
-   "ownership": 43.5,
+   "ownership": 43.2,
    "xpts_total": 3.686,
    "xpts_prev": 3.686,
    "price_change": -0.1,
@@ -4619,7 +4619,7 @@
    "minutes": 1021,
    "ownership": 2,
    "xpts_total": 3.655,
-   "xpts_prev": 3.936,
+   "xpts_prev": 3.655,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.714,
@@ -4765,7 +4765,7 @@
    "minutes": 1064,
    "ownership": 0.1,
    "xpts_total": 3.653,
-   "xpts_prev": 3.754,
+   "xpts_prev": 3.653,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.766,
@@ -4917,7 +4917,7 @@
    "minutes": 1098,
    "ownership": 3.4,
    "xpts_total": 3.647,
-   "xpts_prev": 3.889,
+   "xpts_prev": 3.647,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.786,
@@ -5061,7 +5061,7 @@
    "code": 244851,
    "team_code": 8,
    "minutes": 1230,
-   "ownership": 17.9,
+   "ownership": 17.8,
    "xpts_total": 3.613,
    "xpts_prev": 3.613,
    "price_change": -0.1,
@@ -5279,7 +5279,7 @@
    "minutes": 963,
    "ownership": 1.1,
    "xpts_total": 3.563,
-   "xpts_prev": 3.793,
+   "xpts_prev": 3.563,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.714,
@@ -5355,7 +5355,7 @@
    "minutes": 771,
    "ownership": 1.1,
    "xpts_total": 3.548,
-   "xpts_prev": 3.649,
+   "xpts_prev": 3.548,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.48,
@@ -5429,9 +5429,9 @@
    "code": 477424,
    "team_code": 43,
    "minutes": 916,
-   "ownership": 17.8,
+   "ownership": 17.7,
    "xpts_total": 3.547,
-   "xpts_prev": 3.649,
+   "xpts_prev": 3.547,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.623,
@@ -5507,7 +5507,7 @@
    "minutes": 1089,
    "ownership": 4,
    "xpts_total": 3.525,
-   "xpts_prev": 3.764,
+   "xpts_prev": 3.525,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.786,
@@ -5583,7 +5583,7 @@
    "minutes": 931,
    "ownership": 17.7,
    "xpts_total": 3.485,
-   "xpts_prev": 3.753,
+   "xpts_prev": 3.485,
    "price_change": 0.1,
    "xpts_breakdown": {
     "appearance": 1.571,
@@ -5659,7 +5659,7 @@
    "minutes": 897,
    "ownership": 1,
    "xpts_total": 3.484,
-   "xpts_prev": 3.603,
+   "xpts_prev": 3.484,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.623,
@@ -5809,9 +5809,9 @@
    "code": 200834,
    "team_code": 56,
    "minutes": 1040,
-   "ownership": 1.4,
+   "ownership": 1.5,
    "xpts_total": 3.474,
-   "xpts_prev": 3.742,
+   "xpts_prev": 3.474,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.643,
@@ -6115,7 +6115,7 @@
    "minutes": 997,
    "ownership": 1.1,
    "xpts_total": 3.42,
-   "xpts_prev": 3.563,
+   "xpts_prev": 3.42,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.766,
@@ -6191,7 +6191,7 @@
    "minutes": 844,
    "ownership": 0.4,
    "xpts_total": 3.419,
-   "xpts_prev": 3.543,
+   "xpts_prev": 3.419,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.623,
@@ -6267,7 +6267,7 @@
    "minutes": 1058,
    "ownership": 1.1,
    "xpts_total": 3.404,
-   "xpts_prev": 3.479,
+   "xpts_prev": 3.404,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.909,
@@ -6343,7 +6343,7 @@
    "minutes": 1092,
    "ownership": 0.1,
    "xpts_total": 3.396,
-   "xpts_prev": 3.614,
+   "xpts_prev": 3.396,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.786,
@@ -6419,7 +6419,7 @@
    "minutes": 885,
    "ownership": 2.4,
    "xpts_total": 3.388,
-   "xpts_prev": 3.503,
+   "xpts_prev": 3.388,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1.694,
@@ -6570,7 +6570,7 @@
    "minutes": 576,
    "ownership": 1.7,
    "xpts_total": 3.366,
-   "xpts_prev": 3.574,
+   "xpts_prev": 3.366,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.214,
@@ -6644,9 +6644,9 @@
    "code": 466052,
    "team_code": 43,
    "minutes": 595,
-   "ownership": 21.5,
+   "ownership": 21.3,
    "xpts_total": 3.359,
-   "xpts_prev": 3.617,
+   "xpts_prev": 3.359,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1.143,
@@ -6722,7 +6722,7 @@
    "minutes": 1106,
    "ownership": 0.4,
    "xpts_total": 3.35,
-   "xpts_prev": 3.567,
+   "xpts_prev": 3.35,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.786,
@@ -6798,7 +6798,7 @@
    "minutes": 1181,
    "ownership": 3.2,
    "xpts_total": 3.339,
-   "xpts_prev": 3.395,
+   "xpts_prev": 3.339,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.909,
@@ -6874,7 +6874,7 @@
    "minutes": 929,
    "ownership": 5.3,
    "xpts_total": 3.339,
-   "xpts_prev": 3.428,
+   "xpts_prev": 3.339,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.694,
@@ -7024,9 +7024,9 @@
    "code": 466075,
    "team_code": 3,
    "minutes": 962,
-   "ownership": 41.9,
+   "ownership": 41.8,
    "xpts_total": 3.323,
-   "xpts_prev": 3.544,
+   "xpts_prev": 3.323,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.714,
@@ -7102,7 +7102,7 @@
    "minutes": 879,
    "ownership": 4.3,
    "xpts_total": 3.313,
-   "xpts_prev": 3.568,
+   "xpts_prev": 3.313,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.429,
@@ -7176,9 +7176,9 @@
    "code": 226182,
    "team_code": 2,
    "minutes": 1075,
-   "ownership": 11.8,
+   "ownership": 11.7,
    "xpts_total": 3.312,
-   "xpts_prev": 3.479,
+   "xpts_prev": 3.312,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.857,
@@ -7254,7 +7254,7 @@
    "minutes": 1081,
    "ownership": 0.1,
    "xpts_total": 3.29,
-   "xpts_prev": 3.393,
+   "xpts_prev": 3.29,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.837,
@@ -7406,7 +7406,7 @@
    "minutes": 1036,
    "ownership": 6.5,
    "xpts_total": 3.278,
-   "xpts_prev": 3.53,
+   "xpts_prev": 3.278,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.643,
@@ -7480,9 +7480,9 @@
    "code": 502500,
    "team_code": 94,
    "minutes": 914,
-   "ownership": 6.2,
+   "ownership": 6.3,
    "xpts_total": 3.273,
-   "xpts_prev": 3.525,
+   "xpts_prev": 3.273,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.5,
@@ -7558,7 +7558,7 @@
    "minutes": 1153,
    "ownership": 2.3,
    "xpts_total": 3.273,
-   "xpts_prev": 3.442,
+   "xpts_prev": 3.273,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.857,
@@ -7710,7 +7710,7 @@
    "minutes": 735,
    "ownership": 2.5,
    "xpts_total": 3.26,
-   "xpts_prev": 3.473,
+   "xpts_prev": 3.26,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.571,
@@ -7786,7 +7786,7 @@
    "minutes": 832,
    "ownership": 1,
    "xpts_total": 3.244,
-   "xpts_prev": 3.494,
+   "xpts_prev": 3.244,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.429,
@@ -7988,14 +7988,14 @@
    "name": "Robinson",
    "team": "FUL",
    "position": "DEF",
-   "price": 4.4,
+   "price": 4.3,
    "matches_considered": 11,
    "hit_rate": 0.30716084750820655,
    "mean_actions": 7.363636363636363,
    "near_miss_rate": 0.18181818181818182,
    "consistency": 0.6710391951981672,
    "defcon_xpts": 0.6143216950164131,
-   "value_per_million": 0.1396185670491848,
+   "value_per_million": 0.14286551046893328,
    "last5_actions": [
     12,
     10,
@@ -8008,8 +8008,8 @@
    "minutes": 1019,
    "ownership": 1.1,
    "xpts_total": 3.194,
-   "xpts_prev": 3.4,
-   "price_change": 0,
+   "xpts_prev": 3.194,
+   "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1.714,
     "goals": 0.052,
@@ -8084,7 +8084,7 @@
    "minutes": 777,
    "ownership": 0.8,
    "xpts_total": 3.188,
-   "xpts_prev": 3.433,
+   "xpts_prev": 3.188,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.429,
@@ -8236,7 +8236,7 @@
    "minutes": 1147,
    "ownership": 1.6,
    "xpts_total": 3.183,
-   "xpts_prev": 3.343,
+   "xpts_prev": 3.183,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1.857,
@@ -8312,7 +8312,7 @@
    "minutes": 1132,
    "ownership": 0.2,
    "xpts_total": 3.181,
-   "xpts_prev": 3.236,
+   "xpts_prev": 3.181,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.909,
@@ -8388,7 +8388,7 @@
    "minutes": 995,
    "ownership": 0.1,
    "xpts_total": 3.179,
-   "xpts_prev": 3.423,
+   "xpts_prev": 3.179,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.714,
@@ -8464,7 +8464,7 @@
    "minutes": 1080,
    "ownership": 11.7,
    "xpts_total": 3.174,
-   "xpts_prev": 3.375,
+   "xpts_prev": 3.174,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.714,
@@ -8540,7 +8540,7 @@
    "minutes": 832,
    "ownership": 1.5,
    "xpts_total": 3.174,
-   "xpts_prev": 3.379,
+   "xpts_prev": 3.174,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.5,
@@ -8616,7 +8616,7 @@
    "minutes": 1000,
    "ownership": 1.6,
    "xpts_total": 3.173,
-   "xpts_prev": 3.383,
+   "xpts_prev": 3.173,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.714,
@@ -8692,7 +8692,7 @@
    "minutes": 1101,
    "ownership": 6.3,
    "xpts_total": 3.171,
-   "xpts_prev": 3.301,
+   "xpts_prev": 3.171,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.837,
@@ -8768,7 +8768,7 @@
    "minutes": 1142,
    "ownership": 6.3,
    "xpts_total": 3.149,
-   "xpts_prev": 3.306,
+   "xpts_prev": 3.149,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.857,
@@ -8844,7 +8844,7 @@
    "minutes": 709,
    "ownership": 1,
    "xpts_total": 3.149,
-   "xpts_prev": 3.242,
+   "xpts_prev": 3.149,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.48,
@@ -8920,7 +8920,7 @@
    "minutes": 656,
    "ownership": 0.6,
    "xpts_total": 3.13,
-   "xpts_prev": 3.33,
+   "xpts_prev": 3.13,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.357,
@@ -8996,7 +8996,7 @@
    "minutes": 1022,
    "ownership": 5.3,
    "xpts_total": 3.119,
-   "xpts_prev": 3.359,
+   "xpts_prev": 3.119,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.643,
@@ -9072,7 +9072,7 @@
    "minutes": 1007,
    "ownership": 1.2,
    "xpts_total": 3.113,
-   "xpts_prev": 3.223,
+   "xpts_prev": 3.113,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.766,
@@ -9146,9 +9146,9 @@
    "code": 440993,
    "team_code": 43,
    "minutes": 1034,
-   "ownership": 4.5,
+   "ownership": 4.4,
    "xpts_total": 3.112,
-   "xpts_prev": 3.229,
+   "xpts_prev": 3.112,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.766,
@@ -9223,7 +9223,7 @@
    "minutes": 429,
    "ownership": 0.9,
    "xpts_total": 3.099,
-   "xpts_prev": 3.337,
+   "xpts_prev": 3.099,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.143,
@@ -9299,7 +9299,7 @@
    "minutes": 1130,
    "ownership": 3.4,
    "xpts_total": 3.099,
-   "xpts_prev": 3.167,
+   "xpts_prev": 3.099,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.909,
@@ -9375,7 +9375,7 @@
    "minutes": 712,
    "ownership": 0.5,
    "xpts_total": 3.098,
-   "xpts_prev": 3.336,
+   "xpts_prev": 3.098,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.429,
@@ -9451,7 +9451,7 @@
    "minutes": 939,
    "ownership": 11.3,
    "xpts_total": 3.069,
-   "xpts_prev": 3.305,
+   "xpts_prev": 3.069,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.5,
@@ -9527,7 +9527,7 @@
    "minutes": 837,
    "ownership": 3.9,
    "xpts_total": 3.067,
-   "xpts_prev": 3.268,
+   "xpts_prev": 3.067,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.643,
@@ -9603,7 +9603,7 @@
    "minutes": 783,
    "ownership": 0.2,
    "xpts_total": 3.065,
-   "xpts_prev": 3.264,
+   "xpts_prev": 3.065,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.5,
@@ -9677,9 +9677,9 @@
    "code": 482616,
    "team_code": 14,
    "minutes": 809,
-   "ownership": 3.5,
+   "ownership": 3.4,
    "xpts_total": 3.056,
-   "xpts_prev": 3.291,
+   "xpts_prev": 3.056,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.5,
@@ -9755,7 +9755,7 @@
    "minutes": 1152,
    "ownership": 0.2,
    "xpts_total": 3.055,
-   "xpts_prev": 3.208,
+   "xpts_prev": 3.055,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.857,
@@ -9831,7 +9831,7 @@
    "minutes": 894,
    "ownership": 0.2,
    "xpts_total": 3.052,
-   "xpts_prev": 3.25,
+   "xpts_prev": 3.052,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.643,
@@ -9907,7 +9907,7 @@
    "minutes": 1074,
    "ownership": 0.2,
    "xpts_total": 3.047,
-   "xpts_prev": 3.282,
+   "xpts_prev": 3.047,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.714,
@@ -10053,7 +10053,7 @@
    "minutes": 1028,
    "ownership": 0.3,
    "xpts_total": 3.016,
-   "xpts_prev": 3.247,
+   "xpts_prev": 3.016,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.643,
@@ -10129,7 +10129,7 @@
    "minutes": 1096,
    "ownership": 0.2,
    "xpts_total": 3.015,
-   "xpts_prev": 3.118,
+   "xpts_prev": 3.015,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.837,
@@ -10205,7 +10205,7 @@
    "minutes": 1029,
    "ownership": 1.2,
    "xpts_total": 3.007,
-   "xpts_prev": 3.238,
+   "xpts_prev": 3.007,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.643,
@@ -10281,7 +10281,7 @@
    "minutes": 794,
    "ownership": 0.9,
    "xpts_total": 2.984,
-   "xpts_prev": 3.214,
+   "xpts_prev": 2.984,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.357,
@@ -10357,7 +10357,7 @@
    "minutes": 1006,
    "ownership": 3.8,
    "xpts_total": 2.976,
-   "xpts_prev": 3.205,
+   "xpts_prev": 2.976,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.643,
@@ -10433,7 +10433,7 @@
    "minutes": 987,
    "ownership": 3.8,
    "xpts_total": 2.949,
-   "xpts_prev": 3.142,
+   "xpts_prev": 2.949,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.643,
@@ -10579,7 +10579,7 @@
    "minutes": 841,
    "ownership": 4.8,
    "xpts_total": 2.929,
-   "xpts_prev": 3.006,
+   "xpts_prev": 2.929,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1.551,
@@ -10655,7 +10655,7 @@
    "minutes": 910,
    "ownership": 1.5,
    "xpts_total": 2.909,
-   "xpts_prev": 3.133,
+   "xpts_prev": 2.909,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.571,
@@ -10731,7 +10731,7 @@
    "minutes": 611,
    "ownership": 0.1,
    "xpts_total": 2.898,
-   "xpts_prev": 3.121,
+   "xpts_prev": 2.898,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.143,
@@ -10807,7 +10807,7 @@
    "minutes": 805,
    "ownership": 0.3,
    "xpts_total": 2.859,
-   "xpts_prev": 3.078,
+   "xpts_prev": 2.859,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.571,
@@ -10883,7 +10883,7 @@
    "minutes": 830,
    "ownership": 0.4,
    "xpts_total": 2.846,
-   "xpts_prev": 3.065,
+   "xpts_prev": 2.846,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.429,
@@ -10957,9 +10957,9 @@
    "code": 208706,
    "team_code": 3,
    "minutes": 685,
-   "ownership": 1.9,
+   "ownership": 1.8,
    "xpts_total": 2.819,
-   "xpts_prev": 3.035,
+   "xpts_prev": 2.819,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.357,
@@ -11035,7 +11035,7 @@
    "minutes": 813,
    "ownership": 3.1,
    "xpts_total": 2.811,
-   "xpts_prev": 3.027,
+   "xpts_prev": 2.811,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.357,
@@ -11111,7 +11111,7 @@
    "minutes": 1037,
    "ownership": 0.3,
    "xpts_total": 2.796,
-   "xpts_prev": 2.877,
+   "xpts_prev": 2.796,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.837,
@@ -11187,7 +11187,7 @@
    "minutes": 694,
    "ownership": 0.6,
    "xpts_total": 2.789,
-   "xpts_prev": 2.963,
+   "xpts_prev": 2.789,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.429,
@@ -11263,7 +11263,7 @@
    "minutes": 744,
    "ownership": 0.9,
    "xpts_total": 2.781,
-   "xpts_prev": 2.995,
+   "xpts_prev": 2.781,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.357,
@@ -11339,7 +11339,7 @@
    "minutes": 965,
    "ownership": 0.5,
    "xpts_total": 2.777,
-   "xpts_prev": 2.991,
+   "xpts_prev": 2.777,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.571,
@@ -11413,9 +11413,9 @@
    "code": 154566,
    "team_code": 6,
    "minutes": 730,
-   "ownership": 1.1,
+   "ownership": 1.2,
    "xpts_total": 2.775,
-   "xpts_prev": 2.955,
+   "xpts_prev": 2.775,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.5,
@@ -11491,7 +11491,7 @@
    "minutes": 631,
    "ownership": 0.6,
    "xpts_total": 2.77,
-   "xpts_prev": 2.983,
+   "xpts_prev": 2.77,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.071,
@@ -11567,7 +11567,7 @@
    "minutes": 876,
    "ownership": 0.2,
    "xpts_total": 2.754,
-   "xpts_prev": 2.851,
+   "xpts_prev": 2.754,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.623,
@@ -11643,7 +11643,7 @@
    "minutes": 833,
    "ownership": 1.8,
    "xpts_total": 2.743,
-   "xpts_prev": 2.921,
+   "xpts_prev": 2.743,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.643,
@@ -11719,7 +11719,7 @@
    "minutes": 706,
    "ownership": 1.2,
    "xpts_total": 2.733,
-   "xpts_prev": 2.944,
+   "xpts_prev": 2.733,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.429,
@@ -11795,7 +11795,7 @@
    "minutes": 868,
    "ownership": 0.1,
    "xpts_total": 2.728,
-   "xpts_prev": 2.938,
+   "xpts_prev": 2.728,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.5,
@@ -11871,7 +11871,7 @@
    "minutes": 629,
    "ownership": 2.3,
    "xpts_total": 2.728,
-   "xpts_prev": 2.938,
+   "xpts_prev": 2.728,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.214,
@@ -11947,7 +11947,7 @@
    "minutes": 731,
    "ownership": 1.1,
    "xpts_total": 2.689,
-   "xpts_prev": 2.895,
+   "xpts_prev": 2.689,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.286,
@@ -12023,7 +12023,7 @@
    "minutes": 907,
    "ownership": 0.3,
    "xpts_total": 2.665,
-   "xpts_prev": 2.839,
+   "xpts_prev": 2.665,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.714,
@@ -12097,7 +12097,7 @@
    "minutes": 450,
    "ownership": 0.1,
    "xpts_total": 2.641,
-   "xpts_prev": 2.801,
+   "xpts_prev": 2.641,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.143,
@@ -12173,7 +12173,7 @@
    "minutes": 1119,
    "ownership": 1.8,
    "xpts_total": 2.639,
-   "xpts_prev": 2.746,
+   "xpts_prev": 2.639,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.837,
@@ -12249,7 +12249,7 @@
    "minutes": 584,
    "ownership": 0.7,
    "xpts_total": 2.635,
-   "xpts_prev": 2.838,
+   "xpts_prev": 2.635,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.214,
@@ -12325,7 +12325,7 @@
    "minutes": 993,
    "ownership": 0.2,
    "xpts_total": 2.62,
-   "xpts_prev": 2.707,
+   "xpts_prev": 2.62,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.766,
@@ -12395,7 +12395,7 @@
    "minutes": 900,
    "ownership": 0.5,
    "xpts_total": 2.616,
-   "xpts_prev": 2.817,
+   "xpts_prev": 2.616,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.429,
@@ -12471,7 +12471,7 @@
    "minutes": 823,
    "ownership": 1,
    "xpts_total": 2.611,
-   "xpts_prev": 2.812,
+   "xpts_prev": 2.611,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.429,
@@ -12547,7 +12547,7 @@
    "minutes": 550,
    "ownership": 0.1,
    "xpts_total": 2.6,
-   "xpts_prev": 2.8,
+   "xpts_prev": 2.6,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.214,
@@ -12623,7 +12623,7 @@
    "minutes": 990,
    "ownership": 0.4,
    "xpts_total": 2.599,
-   "xpts_prev": 2.799,
+   "xpts_prev": 2.599,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1.571,
@@ -12699,7 +12699,7 @@
    "minutes": 917,
    "ownership": 0.2,
    "xpts_total": 2.597,
-   "xpts_prev": 2.797,
+   "xpts_prev": 2.597,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.5,
@@ -12775,7 +12775,7 @@
    "minutes": 829,
    "ownership": 0.1,
    "xpts_total": 2.586,
-   "xpts_prev": 2.785,
+   "xpts_prev": 2.586,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.429,
@@ -12851,7 +12851,7 @@
    "minutes": 750,
    "ownership": 1.2,
    "xpts_total": 2.58,
-   "xpts_prev": 2.778,
+   "xpts_prev": 2.58,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.429,
@@ -12925,9 +12925,9 @@
    "code": 232351,
    "team_code": 88,
    "minutes": 867,
-   "ownership": 2,
+   "ownership": 1.9,
    "xpts_total": 2.575,
-   "xpts_prev": 2.663,
+   "xpts_prev": 2.575,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.623,
@@ -13003,7 +13003,7 @@
    "minutes": 814,
    "ownership": 0.1,
    "xpts_total": 2.565,
-   "xpts_prev": 2.735,
+   "xpts_prev": 2.565,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.643,
@@ -13155,7 +13155,7 @@
    "minutes": 771,
    "ownership": 1.4,
    "xpts_total": 2.547,
-   "xpts_prev": 2.705,
+   "xpts_prev": 2.547,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1.429,
@@ -13231,7 +13231,7 @@
    "minutes": 619,
    "ownership": 3.3,
    "xpts_total": 2.546,
-   "xpts_prev": 2.742,
+   "xpts_prev": 2.546,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.143,
@@ -13307,7 +13307,7 @@
    "minutes": 601,
    "ownership": 4.8,
    "xpts_total": 2.541,
-   "xpts_prev": 2.736,
+   "xpts_prev": 2.541,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.071,
@@ -13355,7 +13355,7 @@
      "difficulty": 2
     }
    ],
-   "status": "i"
+   "status": "d"
   },
   {
    "rank": 178,
@@ -13377,7 +13377,7 @@
    "minutes": 810,
    "ownership": 1,
    "xpts_total": 2.529,
-   "xpts_prev": 2.723,
+   "xpts_prev": 2.529,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.286,
@@ -13453,7 +13453,7 @@
    "minutes": 893,
    "ownership": 0.6,
    "xpts_total": 2.526,
-   "xpts_prev": 2.72,
+   "xpts_prev": 2.526,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.571,
@@ -13529,7 +13529,7 @@
    "minutes": 735,
    "ownership": 0.4,
    "xpts_total": 2.526,
-   "xpts_prev": 2.688,
+   "xpts_prev": 2.526,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.429,
@@ -13605,7 +13605,7 @@
    "minutes": 667,
    "ownership": 0.2,
    "xpts_total": 2.518,
-   "xpts_prev": 2.712,
+   "xpts_prev": 2.518,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.143,
@@ -13681,7 +13681,7 @@
    "minutes": 791,
    "ownership": 0.9,
    "xpts_total": 2.517,
-   "xpts_prev": 2.711,
+   "xpts_prev": 2.517,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.357,
@@ -13757,7 +13757,7 @@
    "minutes": 813,
    "ownership": 1.7,
    "xpts_total": 2.515,
-   "xpts_prev": 2.708,
+   "xpts_prev": 2.515,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.357,
@@ -13832,7 +13832,7 @@
    "minutes": 396,
    "ownership": 1.4,
    "xpts_total": 2.49,
-   "xpts_prev": 2.681,
+   "xpts_prev": 2.49,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -13906,9 +13906,9 @@
    "code": 216646,
    "team_code": 4,
    "minutes": 761,
-   "ownership": 6.4,
+   "ownership": 6.3,
    "xpts_total": 2.488,
-   "xpts_prev": 2.648,
+   "xpts_prev": 2.488,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.5,
@@ -13982,9 +13982,9 @@
    "code": 437730,
    "team_code": 43,
    "minutes": 646,
-   "ownership": 5.1,
+   "ownership": 5.2,
    "xpts_total": 2.469,
-   "xpts_prev": 2.659,
+   "xpts_prev": 2.469,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.143,
@@ -14060,7 +14060,7 @@
    "minutes": 727,
    "ownership": 2.5,
    "xpts_total": 2.465,
-   "xpts_prev": 2.655,
+   "xpts_prev": 2.465,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.214,
@@ -14134,9 +14134,9 @@
    "code": 248875,
    "team_code": 43,
    "minutes": 656,
-   "ownership": 3.3,
+   "ownership": 3.2,
    "xpts_total": 2.46,
-   "xpts_prev": 2.649,
+   "xpts_prev": 2.46,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.214,
@@ -14212,7 +14212,7 @@
    "minutes": 933,
    "ownership": 0.1,
    "xpts_total": 2.457,
-   "xpts_prev": 2.646,
+   "xpts_prev": 2.457,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.571,
@@ -14288,7 +14288,7 @@
    "minutes": 705,
    "ownership": 0.4,
    "xpts_total": 2.434,
-   "xpts_prev": 2.502,
+   "xpts_prev": 2.434,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.48,
@@ -14364,7 +14364,7 @@
    "minutes": 905,
    "ownership": 0.6,
    "xpts_total": 2.428,
-   "xpts_prev": 2.59,
+   "xpts_prev": 2.428,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.714,
@@ -14440,7 +14440,7 @@
    "minutes": 630,
    "ownership": 0.4,
    "xpts_total": 2.425,
-   "xpts_prev": 2.612,
+   "xpts_prev": 2.425,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.214,
@@ -14514,9 +14514,9 @@
    "code": 475168,
    "team_code": 8,
    "minutes": 521,
-   "ownership": 23.5,
+   "ownership": 23.4,
    "xpts_total": 2.422,
-   "xpts_prev": 2.608,
+   "xpts_prev": 2.422,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.857,
@@ -14592,7 +14592,7 @@
    "minutes": 810,
    "ownership": 0.1,
    "xpts_total": 2.413,
-   "xpts_prev": 2.599,
+   "xpts_prev": 2.413,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.357,
@@ -14668,7 +14668,7 @@
    "minutes": 632,
    "ownership": 0.8,
    "xpts_total": 2.407,
-   "xpts_prev": 2.592,
+   "xpts_prev": 2.407,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.143,
@@ -14744,7 +14744,7 @@
    "minutes": 626,
    "ownership": 2.1,
    "xpts_total": 2.388,
-   "xpts_prev": 2.572,
+   "xpts_prev": 2.388,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.143,
@@ -14820,7 +14820,7 @@
    "minutes": 802,
    "ownership": 0.2,
    "xpts_total": 2.388,
-   "xpts_prev": 2.572,
+   "xpts_prev": 2.388,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.5,
@@ -14876,14 +14876,14 @@
    "name": "White",
    "team": "ARS",
    "position": "DEF",
-   "price": 5.3,
+   "price": 5.2,
    "matches_considered": 7,
    "hit_rate": 0.1061284284202816,
    "mean_actions": 4.428571428571429,
    "near_miss_rate": 0,
    "consistency": 0.6407893959464502,
    "defcon_xpts": 0.2122568568405632,
-   "value_per_million": 0.04004846355482325,
+   "value_per_million": 0.04081862631549292,
    "last5_actions": [
     6,
     4,
@@ -14896,8 +14896,8 @@
    "minutes": 592,
    "ownership": 3.3,
    "xpts_total": 2.385,
-   "xpts_prev": 2.569,
-   "price_change": 0,
+   "xpts_prev": 2.385,
+   "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1.071,
     "goals": 0.049,
@@ -14972,7 +14972,7 @@
    "minutes": 839,
    "ownership": 1.1,
    "xpts_total": 2.38,
-   "xpts_prev": 2.563,
+   "xpts_prev": 2.38,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.357,
@@ -15048,7 +15048,7 @@
    "minutes": 596,
    "ownership": 4.7,
    "xpts_total": 2.375,
-   "xpts_prev": 2.557,
+   "xpts_prev": 2.375,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1,
@@ -15123,7 +15123,7 @@
    "minutes": 511,
    "ownership": 1.3,
    "xpts_total": 2.366,
-   "xpts_prev": 2.548,
+   "xpts_prev": 2.366,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.071,
@@ -15199,7 +15199,7 @@
    "minutes": 651,
    "ownership": 0.5,
    "xpts_total": 2.365,
-   "xpts_prev": 2.547,
+   "xpts_prev": 2.365,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.214,
@@ -15275,7 +15275,7 @@
    "minutes": 592,
    "ownership": 0.2,
    "xpts_total": 2.353,
-   "xpts_prev": 2.534,
+   "xpts_prev": 2.353,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.214,
@@ -15351,7 +15351,7 @@
    "minutes": 679,
    "ownership": 0.1,
    "xpts_total": 2.352,
-   "xpts_prev": 2.533,
+   "xpts_prev": 2.352,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.143,
@@ -15427,7 +15427,7 @@
    "minutes": 605,
    "ownership": 2.8,
    "xpts_total": 2.328,
-   "xpts_prev": 2.508,
+   "xpts_prev": 2.328,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1,
@@ -15503,7 +15503,7 @@
    "minutes": 958,
    "ownership": 0.1,
    "xpts_total": 2.31,
-   "xpts_prev": 2.398,
+   "xpts_prev": 2.31,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.766,
@@ -15579,7 +15579,7 @@
    "minutes": 731,
    "ownership": 0.1,
    "xpts_total": 2.29,
-   "xpts_prev": 2.466,
+   "xpts_prev": 2.29,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.286,
@@ -15655,7 +15655,7 @@
    "minutes": 588,
    "ownership": 0.1,
    "xpts_total": 2.289,
-   "xpts_prev": 2.429,
+   "xpts_prev": 2.289,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.357,
@@ -15711,14 +15711,14 @@
    "name": "Gonzalo",
    "team": "FUL",
    "position": "FWD",
-   "price": 5.7,
+   "price": 5.6,
    "matches_considered": 10,
    "hit_rate": 0.0010946907498631637,
    "mean_actions": 2.7,
    "near_miss_rate": 0,
    "consistency": 0.3364269308455957,
    "defcon_xpts": 0.0021893814997263274,
-   "value_per_million": 0.0003841020174958469,
+   "value_per_million": 0.00039096098209398706,
    "last5_actions": [
     1,
     3,
@@ -15731,8 +15731,8 @@
    "minutes": 910,
    "ownership": 2.3,
    "xpts_total": 2.283,
-   "xpts_prev": 2.432,
-   "price_change": 0,
+   "xpts_prev": 2.283,
+   "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1.643,
     "goals": 0.509,
@@ -15875,7 +15875,7 @@
    "minutes": 394,
    "ownership": 0.3,
    "xpts_total": 2.255,
-   "xpts_prev": 2.429,
+   "xpts_prev": 2.255,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -15951,7 +15951,7 @@
    "minutes": 1080,
    "ownership": 1.7,
    "xpts_total": 2.222,
-   "xpts_prev": 2.393,
+   "xpts_prev": 2.222,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.714,
@@ -16025,7 +16025,7 @@
    "minutes": 531,
    "ownership": 0.1,
    "xpts_total": 2.194,
-   "xpts_prev": 2.326,
+   "xpts_prev": 2.194,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.143,
@@ -16101,7 +16101,7 @@
    "minutes": 591,
    "ownership": 0.1,
    "xpts_total": 2.184,
-   "xpts_prev": 2.321,
+   "xpts_prev": 2.184,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.286,
@@ -16177,7 +16177,7 @@
    "minutes": 822,
    "ownership": 1.2,
    "xpts_total": 2.179,
-   "xpts_prev": 2.347,
+   "xpts_prev": 2.179,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.357,
@@ -16251,9 +16251,9 @@
    "code": 243526,
    "team_code": 2,
    "minutes": 893,
-   "ownership": 0.1,
+   "ownership": 0.2,
    "xpts_total": 2.178,
-   "xpts_prev": 2.345,
+   "xpts_prev": 2.178,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.5,
@@ -16328,7 +16328,7 @@
    "minutes": 435,
    "ownership": 0.2,
    "xpts_total": 2.173,
-   "xpts_prev": 2.341,
+   "xpts_prev": 2.173,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -16404,7 +16404,7 @@
    "minutes": 486,
    "ownership": 0.3,
    "xpts_total": 2.172,
-   "xpts_prev": 2.339,
+   "xpts_prev": 2.172,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1,
@@ -16478,7 +16478,7 @@
    "minutes": 405,
    "ownership": 0.1,
    "xpts_total": 2.171,
-   "xpts_prev": 2.338,
+   "xpts_prev": 2.171,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -16630,7 +16630,7 @@
    "minutes": 685,
    "ownership": 0.3,
    "xpts_total": 2.138,
-   "xpts_prev": 2.302,
+   "xpts_prev": 2.138,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.357,
@@ -16706,7 +16706,7 @@
    "minutes": 700,
    "ownership": 0.1,
    "xpts_total": 2.135,
-   "xpts_prev": 2.299,
+   "xpts_prev": 2.135,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.214,
@@ -16782,7 +16782,7 @@
    "minutes": 1050,
    "ownership": 0.8,
    "xpts_total": 2.117,
-   "xpts_prev": 2.249,
+   "xpts_prev": 2.117,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.714,
@@ -16857,7 +16857,7 @@
    "minutes": 488,
    "ownership": 1.6,
    "xpts_total": 2.094,
-   "xpts_prev": 2.255,
+   "xpts_prev": 2.094,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.071,
@@ -16932,7 +16932,7 @@
    "minutes": 402,
    "ownership": 0.2,
    "xpts_total": 2.091,
-   "xpts_prev": 2.251,
+   "xpts_prev": 2.091,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1,
@@ -17008,7 +17008,7 @@
    "minutes": 598,
    "ownership": 0,
    "xpts_total": 2.074,
-   "xpts_prev": 2.233,
+   "xpts_prev": 2.074,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.071,
@@ -17082,7 +17082,7 @@
    "minutes": 406,
    "ownership": 0.8,
    "xpts_total": 2.06,
-   "xpts_prev": 2.218,
+   "xpts_prev": 2.06,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.071,
@@ -17152,7 +17152,7 @@
    "minutes": 884,
    "ownership": 3.1,
    "xpts_total": 2.054,
-   "xpts_prev": 2.212,
+   "xpts_prev": 2.054,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.429,
@@ -17228,7 +17228,7 @@
    "minutes": 591,
    "ownership": 0.2,
    "xpts_total": 2.036,
-   "xpts_prev": 2.192,
+   "xpts_prev": 2.036,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.286,
@@ -17302,7 +17302,7 @@
    "minutes": 382,
    "ownership": 0.1,
    "xpts_total": 2.026,
-   "xpts_prev": 2.181,
+   "xpts_prev": 2.026,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.071,
@@ -17378,7 +17378,7 @@
    "minutes": 552,
    "ownership": 0,
    "xpts_total": 2.024,
-   "xpts_prev": 2.18,
+   "xpts_prev": 2.024,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.071,
@@ -17454,7 +17454,7 @@
    "minutes": 557,
    "ownership": 5.3,
    "xpts_total": 2.004,
-   "xpts_prev": 2.158,
+   "xpts_prev": 2.004,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1,
@@ -17529,7 +17529,7 @@
    "minutes": 427,
    "ownership": 0.1,
    "xpts_total": 1.993,
-   "xpts_prev": 2.114,
+   "xpts_prev": 1.993,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.214,
@@ -17585,14 +17585,14 @@
    "name": "Torp",
    "team": "COV",
    "position": "MID",
-   "price": 5.3,
+   "price": 5.2,
    "matches_considered": 5,
    "hit_rate": 0.2858181157445262,
    "mean_actions": 9.8,
    "near_miss_rate": 0.2,
    "consistency": 0.7014543094218818,
    "defcon_xpts": 0.5716362314890524,
-   "value_per_million": 0.10785589273378347,
+   "value_per_million": 0.10993004451712546,
    "last5_actions": [
     8,
     13,
@@ -17605,8 +17605,8 @@
    "minutes": 476,
    "ownership": 0.1,
    "xpts_total": 1.977,
-   "xpts_prev": 2.129,
-   "price_change": 0,
+   "xpts_prev": 1.977,
+   "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1.071,
     "goals": 0.111,
@@ -17681,7 +17681,7 @@
    "minutes": 586,
    "ownership": 0.1,
    "xpts_total": 1.967,
-   "xpts_prev": 2.118,
+   "xpts_prev": 1.967,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.071,
@@ -17755,7 +17755,7 @@
    "minutes": 322,
    "ownership": 1.6,
    "xpts_total": 1.957,
-   "xpts_prev": 2.107,
+   "xpts_prev": 1.957,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -17829,9 +17829,9 @@
    "code": 439509,
    "team_code": 3,
    "minutes": 601,
-   "ownership": 3.5,
+   "ownership": 3.4,
    "xpts_total": 1.938,
-   "xpts_prev": 2.088,
+   "xpts_prev": 1.938,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1.143,
@@ -17905,7 +17905,7 @@
    "minutes": 405,
    "ownership": 0,
    "xpts_total": 1.935,
-   "xpts_prev": 2.084,
+   "xpts_prev": 1.935,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.857,
@@ -17981,7 +17981,7 @@
    "minutes": 635,
    "ownership": 0.2,
    "xpts_total": 1.932,
-   "xpts_prev": 2.081,
+   "xpts_prev": 1.932,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.214,
@@ -18057,7 +18057,7 @@
    "minutes": 622,
    "ownership": 0.1,
    "xpts_total": 1.92,
-   "xpts_prev": 2.067,
+   "xpts_prev": 1.92,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.214,
@@ -18133,7 +18133,7 @@
    "minutes": 659,
    "ownership": 0.9,
    "xpts_total": 1.92,
-   "xpts_prev": 2.068,
+   "xpts_prev": 1.92,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.071,
@@ -18209,7 +18209,7 @@
    "minutes": 855,
    "ownership": 0.5,
    "xpts_total": 1.915,
-   "xpts_prev": 2.062,
+   "xpts_prev": 1.915,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.5,
@@ -18282,7 +18282,7 @@
    "minutes": 276,
    "ownership": 0.9,
    "xpts_total": 1.915,
-   "xpts_prev": 2.063,
+   "xpts_prev": 1.915,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -18358,7 +18358,7 @@
    "minutes": 526,
    "ownership": 1.1,
    "xpts_total": 1.915,
-   "xpts_prev": 2.062,
+   "xpts_prev": 1.915,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.071,
@@ -18434,7 +18434,7 @@
    "minutes": 543,
    "ownership": 7.6,
    "xpts_total": 1.913,
-   "xpts_prev": 2.06,
+   "xpts_prev": 1.913,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.286,
@@ -18490,14 +18490,14 @@
    "name": "Hinshelwood",
    "team": "BHA",
    "position": "MID",
-   "price": 5.9,
+   "price": 5.8,
    "matches_considered": 2,
    "hit_rate": 0.09539384028345599,
    "mean_actions": 4.5,
    "near_miss_rate": 0,
    "consistency": 0.6666666666666667,
    "defcon_xpts": 0.19078768056691198,
-   "value_per_million": 0.03233689501134101,
+   "value_per_million": 0.032894427683950345,
    "last5_actions": [
     3,
     6
@@ -18507,8 +18507,8 @@
    "minutes": 270,
    "ownership": 0.5,
    "xpts_total": 1.912,
-   "xpts_prev": 2.059,
-   "price_change": 0,
+   "xpts_prev": 1.912,
+   "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 0.714,
     "goals": 0.793,
@@ -18583,7 +18583,7 @@
    "minutes": 836,
    "ownership": 0,
    "xpts_total": 1.907,
-   "xpts_prev": 2.054,
+   "xpts_prev": 1.907,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.5,
@@ -18657,7 +18657,7 @@
    "minutes": 470,
    "ownership": 0.2,
    "xpts_total": 1.904,
-   "xpts_prev": 2.05,
+   "xpts_prev": 1.904,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1,
@@ -18733,7 +18733,7 @@
    "minutes": 783,
    "ownership": 0.9,
    "xpts_total": 1.897,
-   "xpts_prev": 2.043,
+   "xpts_prev": 1.897,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.286,
@@ -18809,7 +18809,7 @@
    "minutes": 678,
    "ownership": 0.2,
    "xpts_total": 1.874,
-   "xpts_prev": 2.018,
+   "xpts_prev": 1.874,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.143,
@@ -18882,9 +18882,9 @@
    "code": 231747,
    "team_code": 31,
    "minutes": 309,
-   "ownership": 1.6,
+   "ownership": 1.7,
    "xpts_total": 1.866,
-   "xpts_prev": 2.009,
+   "xpts_prev": 1.866,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.714,
@@ -19036,7 +19036,7 @@
    "minutes": 634,
    "ownership": 1.6,
    "xpts_total": 1.842,
-   "xpts_prev": 1.984,
+   "xpts_prev": 1.842,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.071,
@@ -19110,7 +19110,7 @@
    "minutes": 372,
    "ownership": 0.3,
    "xpts_total": 1.821,
-   "xpts_prev": 1.961,
+   "xpts_prev": 1.821,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -19185,7 +19185,7 @@
    "minutes": 415,
    "ownership": 0.3,
    "xpts_total": 1.82,
-   "xpts_prev": 1.959,
+   "xpts_prev": 1.82,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.071,
@@ -19261,7 +19261,7 @@
    "minutes": 618,
    "ownership": 0.4,
    "xpts_total": 1.82,
-   "xpts_prev": 1.96,
+   "xpts_prev": 1.82,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.214,
@@ -19337,7 +19337,7 @@
    "minutes": 647,
    "ownership": 0.1,
    "xpts_total": 1.814,
-   "xpts_prev": 1.954,
+   "xpts_prev": 1.814,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.214,
@@ -19412,7 +19412,7 @@
    "minutes": 487,
    "ownership": 0.3,
    "xpts_total": 1.797,
-   "xpts_prev": 1.935,
+   "xpts_prev": 1.797,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -19488,7 +19488,7 @@
    "minutes": 477,
    "ownership": 0.2,
    "xpts_total": 1.786,
-   "xpts_prev": 1.923,
+   "xpts_prev": 1.786,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -19562,7 +19562,7 @@
    "minutes": 500,
    "ownership": 0.4,
    "xpts_total": 1.772,
-   "xpts_prev": 1.908,
+   "xpts_prev": 1.772,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1,
@@ -19635,7 +19635,7 @@
    "minutes": 366,
    "ownership": 0.4,
    "xpts_total": 1.758,
-   "xpts_prev": 1.778,
+   "xpts_prev": 1.758,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.123,
@@ -19711,7 +19711,7 @@
    "minutes": 720,
    "ownership": 0.7,
    "xpts_total": 1.754,
-   "xpts_prev": 1.889,
+   "xpts_prev": 1.754,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.143,
@@ -19787,7 +19787,7 @@
    "minutes": 435,
    "ownership": 0.4,
    "xpts_total": 1.746,
-   "xpts_prev": 1.88,
+   "xpts_prev": 1.746,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1,
@@ -19843,14 +19843,14 @@
    "name": "Barkley",
    "team": "AVL",
    "position": "MID",
-   "price": 4.9,
+   "price": 4.8,
    "matches_considered": 4,
    "hit_rate": 0.07154538021259199,
    "mean_actions": 6,
    "near_miss_rate": 0.25,
    "consistency": 0.45993827513267826,
    "defcon_xpts": 0.14309076042518398,
-   "value_per_million": 0.029202196005139586,
+   "value_per_million": 0.029810575088579996,
    "last5_actions": [
     1,
     10,
@@ -19862,8 +19862,8 @@
    "minutes": 425,
    "ownership": 0.2,
    "xpts_total": 1.723,
-   "xpts_prev": 1.829,
-   "price_change": 0,
+   "xpts_prev": 1.723,
+   "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1.214,
     "goals": 0.132,
@@ -19937,7 +19937,7 @@
    "minutes": 432,
    "ownership": 0,
    "xpts_total": 1.706,
-   "xpts_prev": 1.837,
+   "xpts_prev": 1.706,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.857,
@@ -20011,7 +20011,7 @@
    "minutes": 368,
    "ownership": 0.1,
    "xpts_total": 1.706,
-   "xpts_prev": 1.837,
+   "xpts_prev": 1.706,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.857,
@@ -20083,7 +20083,7 @@
    "minutes": 293,
    "ownership": 0.1,
    "xpts_total": 1.705,
-   "xpts_prev": 1.836,
+   "xpts_prev": 1.705,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -20159,7 +20159,7 @@
    "minutes": 617,
    "ownership": 0.4,
    "xpts_total": 1.704,
-   "xpts_prev": 1.835,
+   "xpts_prev": 1.704,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.143,
@@ -20233,7 +20233,7 @@
    "minutes": 402,
    "ownership": 0.2,
    "xpts_total": 1.697,
-   "xpts_prev": 1.828,
+   "xpts_prev": 1.697,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -20309,7 +20309,7 @@
    "minutes": 436,
    "ownership": 0.1,
    "xpts_total": 1.696,
-   "xpts_prev": 1.801,
+   "xpts_prev": 1.696,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.286,
@@ -20385,7 +20385,7 @@
    "minutes": 536,
    "ownership": 0.1,
    "xpts_total": 1.665,
-   "xpts_prev": 1.793,
+   "xpts_prev": 1.665,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.214,
@@ -20459,7 +20459,7 @@
    "minutes": 443,
    "ownership": 0.5,
    "xpts_total": 1.659,
-   "xpts_prev": 1.787,
+   "xpts_prev": 1.659,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.857,
@@ -20535,7 +20535,7 @@
    "minutes": 523,
    "ownership": 0.5,
    "xpts_total": 1.651,
-   "xpts_prev": 1.777,
+   "xpts_prev": 1.651,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -20611,7 +20611,7 @@
    "minutes": 634,
    "ownership": 3.8,
    "xpts_total": 1.636,
-   "xpts_prev": 1.761,
+   "xpts_prev": 1.636,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.071,
@@ -20684,7 +20684,7 @@
    "minutes": 379,
    "ownership": 0.3,
    "xpts_total": 1.628,
-   "xpts_prev": 1.753,
+   "xpts_prev": 1.628,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1,
@@ -20760,7 +20760,7 @@
    "minutes": 556,
    "ownership": 0.1,
    "xpts_total": 1.613,
-   "xpts_prev": 1.737,
+   "xpts_prev": 1.613,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -20836,7 +20836,7 @@
    "minutes": 637,
    "ownership": 0.3,
    "xpts_total": 1.61,
-   "xpts_prev": 1.734,
+   "xpts_prev": 1.61,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.071,
@@ -20910,7 +20910,7 @@
    "minutes": 373,
    "ownership": 0.1,
    "xpts_total": 1.596,
-   "xpts_prev": 1.719,
+   "xpts_prev": 1.596,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -20985,7 +20985,7 @@
    "minutes": 425,
    "ownership": 0.1,
    "xpts_total": 1.593,
-   "xpts_prev": 1.715,
+   "xpts_prev": 1.593,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1.143,
@@ -21061,7 +21061,7 @@
    "minutes": 500,
    "ownership": 0.4,
    "xpts_total": 1.574,
-   "xpts_prev": 1.695,
+   "xpts_prev": 1.574,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 1.143,
@@ -21135,7 +21135,7 @@
    "minutes": 405,
    "ownership": 1.1,
    "xpts_total": 1.574,
-   "xpts_prev": 1.695,
+   "xpts_prev": 1.574,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.071,
@@ -21211,7 +21211,7 @@
    "minutes": 727,
    "ownership": 0.2,
    "xpts_total": 1.568,
-   "xpts_prev": 1.688,
+   "xpts_prev": 1.568,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.357,
@@ -21283,7 +21283,7 @@
    "minutes": 199,
    "ownership": 0.2,
    "xpts_total": 1.556,
-   "xpts_prev": 1.676,
+   "xpts_prev": 1.556,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.714,
@@ -21357,7 +21357,7 @@
    "minutes": 269,
    "ownership": 0.6,
    "xpts_total": 1.54,
-   "xpts_prev": 1.658,
+   "xpts_prev": 1.54,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.643,
@@ -21429,7 +21429,7 @@
    "minutes": 244,
    "ownership": 0.3,
    "xpts_total": 1.515,
-   "xpts_prev": 1.632,
+   "xpts_prev": 1.515,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -21501,7 +21501,7 @@
    "minutes": 316,
    "ownership": 0.4,
    "xpts_total": 1.508,
-   "xpts_prev": 1.624,
+   "xpts_prev": 1.508,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.857,
@@ -21574,7 +21574,7 @@
    "minutes": 300,
    "ownership": 0.4,
    "xpts_total": 1.507,
-   "xpts_prev": 1.623,
+   "xpts_prev": 1.507,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.857,
@@ -21650,7 +21650,7 @@
    "minutes": 544,
    "ownership": 1.1,
    "xpts_total": 1.502,
-   "xpts_prev": 1.617,
+   "xpts_prev": 1.502,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -21726,7 +21726,7 @@
    "minutes": 473,
    "ownership": 0.1,
    "xpts_total": 1.49,
-   "xpts_prev": 1.605,
+   "xpts_prev": 1.49,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1.071,
@@ -21798,7 +21798,7 @@
    "minutes": 314,
    "ownership": 0,
    "xpts_total": 1.482,
-   "xpts_prev": 1.596,
+   "xpts_prev": 1.482,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.857,
@@ -21873,7 +21873,7 @@
    "minutes": 323,
    "ownership": 0.3,
    "xpts_total": 1.474,
-   "xpts_prev": 1.587,
+   "xpts_prev": 1.474,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.857,
@@ -21947,7 +21947,7 @@
    "minutes": 363,
    "ownership": 0.2,
    "xpts_total": 1.47,
-   "xpts_prev": 1.583,
+   "xpts_prev": 1.47,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.714,
@@ -22022,7 +22022,7 @@
    "minutes": 430,
    "ownership": 0,
    "xpts_total": 1.469,
-   "xpts_prev": 1.582,
+   "xpts_prev": 1.469,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -22096,7 +22096,7 @@
    "minutes": 298,
    "ownership": 0.1,
    "xpts_total": 1.459,
-   "xpts_prev": 1.571,
+   "xpts_prev": 1.459,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.786,
@@ -22169,7 +22169,7 @@
    "minutes": 326,
    "ownership": 2.8,
    "xpts_total": 1.451,
-   "xpts_prev": 1.562,
+   "xpts_prev": 1.451,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -22241,7 +22241,7 @@
    "minutes": 203,
    "ownership": 0,
    "xpts_total": 1.447,
-   "xpts_prev": 1.559,
+   "xpts_prev": 1.447,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.786,
@@ -22316,7 +22316,7 @@
    "minutes": 475,
    "ownership": 0.3,
    "xpts_total": 1.429,
-   "xpts_prev": 1.539,
+   "xpts_prev": 1.429,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -22390,7 +22390,7 @@
    "minutes": 348,
    "ownership": 0.4,
    "xpts_total": 1.402,
-   "xpts_prev": 1.51,
+   "xpts_prev": 1.402,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -22462,7 +22462,7 @@
    "minutes": 174,
    "ownership": 0,
    "xpts_total": 1.4,
-   "xpts_prev": 1.508,
+   "xpts_prev": 1.4,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -22536,9 +22536,9 @@
    "code": 696104,
    "team_code": 56,
    "minutes": 471,
-   "ownership": 0.2,
+   "ownership": 0.3,
    "xpts_total": 1.397,
-   "xpts_prev": 1.505,
+   "xpts_prev": 1.397,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.714,
@@ -22614,7 +22614,7 @@
    "minutes": 441,
    "ownership": 0.3,
    "xpts_total": 1.393,
-   "xpts_prev": 1.5,
+   "xpts_prev": 1.393,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.714,
@@ -22689,7 +22689,7 @@
    "minutes": 374,
    "ownership": 1,
    "xpts_total": 1.372,
-   "xpts_prev": 1.477,
+   "xpts_prev": 1.372,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.714,
@@ -22761,7 +22761,7 @@
    "minutes": 360,
    "ownership": 0.1,
    "xpts_total": 1.338,
-   "xpts_prev": 1.441,
+   "xpts_prev": 1.338,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -22837,7 +22837,7 @@
    "minutes": 450,
    "ownership": 0.8,
    "xpts_total": 1.338,
-   "xpts_prev": 1.441,
+   "xpts_prev": 1.338,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.714,
@@ -22912,7 +22912,7 @@
    "minutes": 360,
    "ownership": 0,
    "xpts_total": 1.329,
-   "xpts_prev": 1.431,
+   "xpts_prev": 1.329,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.714,
@@ -22985,7 +22985,7 @@
    "minutes": 350,
    "ownership": 0.1,
    "xpts_total": 1.316,
-   "xpts_prev": 1.417,
+   "xpts_prev": 1.316,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.857,
@@ -23061,7 +23061,7 @@
    "minutes": 462,
    "ownership": 0.1,
    "xpts_total": 1.311,
-   "xpts_prev": 1.412,
+   "xpts_prev": 1.311,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.929,
@@ -23132,9 +23132,9 @@
    "code": 503037,
    "team_code": 8,
    "minutes": 230,
-   "ownership": 1.1,
+   "ownership": 1.2,
    "xpts_total": 1.301,
-   "xpts_prev": 1.401,
+   "xpts_prev": 1.301,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.5,
@@ -23207,7 +23207,7 @@
    "minutes": 271,
    "ownership": 0.7,
    "xpts_total": 1.289,
-   "xpts_prev": 1.388,
+   "xpts_prev": 1.289,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1,
@@ -23279,7 +23279,7 @@
    "minutes": 158,
    "ownership": 0,
    "xpts_total": 1.283,
-   "xpts_prev": 1.382,
+   "xpts_prev": 1.283,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.571,
@@ -23355,7 +23355,7 @@
    "minutes": 471,
    "ownership": 0.3,
    "xpts_total": 1.268,
-   "xpts_prev": 1.365,
+   "xpts_prev": 1.268,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.857,
@@ -23425,7 +23425,7 @@
    "minutes": 450,
    "ownership": 0.1,
    "xpts_total": 1.267,
-   "xpts_prev": 1.364,
+   "xpts_prev": 1.267,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.714,
@@ -23498,7 +23498,7 @@
    "minutes": 286,
    "ownership": 0,
    "xpts_total": 1.265,
-   "xpts_prev": 1.363,
+   "xpts_prev": 1.265,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.714,
@@ -23572,7 +23572,7 @@
    "minutes": 298,
    "ownership": 0.3,
    "xpts_total": 1.264,
-   "xpts_prev": 1.361,
+   "xpts_prev": 1.264,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 0.5,
@@ -23644,7 +23644,7 @@
    "minutes": 238,
    "ownership": 0.1,
    "xpts_total": 1.262,
-   "xpts_prev": 1.359,
+   "xpts_prev": 1.262,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.786,
@@ -23718,7 +23718,7 @@
    "minutes": 372,
    "ownership": 0,
    "xpts_total": 1.257,
-   "xpts_prev": 1.353,
+   "xpts_prev": 1.257,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.857,
@@ -23791,7 +23791,7 @@
    "minutes": 271,
    "ownership": 0.4,
    "xpts_total": 1.238,
-   "xpts_prev": 1.333,
+   "xpts_prev": 1.238,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.643,
@@ -23866,7 +23866,7 @@
    "minutes": 382,
    "ownership": 0,
    "xpts_total": 1.215,
-   "xpts_prev": 1.308,
+   "xpts_prev": 1.215,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.643,
@@ -23939,7 +23939,7 @@
    "minutes": 259,
    "ownership": 0.5,
    "xpts_total": 1.21,
-   "xpts_prev": 1.303,
+   "xpts_prev": 1.21,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.571,
@@ -24013,7 +24013,7 @@
    "minutes": 289,
    "ownership": 1.1,
    "xpts_total": 1.207,
-   "xpts_prev": 1.3,
+   "xpts_prev": 1.207,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.786,
@@ -24088,7 +24088,7 @@
    "minutes": 400,
    "ownership": 0.7,
    "xpts_total": 1.202,
-   "xpts_prev": 1.295,
+   "xpts_prev": 1.202,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 1,
@@ -24160,7 +24160,7 @@
    "minutes": 180,
    "ownership": 0.1,
    "xpts_total": 1.19,
-   "xpts_prev": 1.282,
+   "xpts_prev": 1.19,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.786,
@@ -24235,7 +24235,7 @@
    "minutes": 441,
    "ownership": 1.1,
    "xpts_total": 1.185,
-   "xpts_prev": 1.276,
+   "xpts_prev": 1.185,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.786,
@@ -24309,7 +24309,7 @@
    "minutes": 341,
    "ownership": 0.7,
    "xpts_total": 1.175,
-   "xpts_prev": 1.266,
+   "xpts_prev": 1.175,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.714,
@@ -24384,7 +24384,7 @@
    "minutes": 412,
    "ownership": 0.4,
    "xpts_total": 1.165,
-   "xpts_prev": 1.255,
+   "xpts_prev": 1.165,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.714,
@@ -24457,7 +24457,7 @@
    "minutes": 306,
    "ownership": 1,
    "xpts_total": 1.152,
-   "xpts_prev": 1.24,
+   "xpts_prev": 1.152,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.571,
@@ -24530,7 +24530,7 @@
    "minutes": 210,
    "ownership": 0.2,
    "xpts_total": 1.132,
-   "xpts_prev": 1.219,
+   "xpts_prev": 1.132,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 0.5,
@@ -24602,7 +24602,7 @@
    "minutes": 233,
    "ownership": 0.1,
    "xpts_total": 1.13,
-   "xpts_prev": 1.217,
+   "xpts_prev": 1.13,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.571,
@@ -24676,7 +24676,7 @@
    "minutes": 368,
    "ownership": 0.1,
    "xpts_total": 1.129,
-   "xpts_prev": 1.216,
+   "xpts_prev": 1.129,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.786,
@@ -24749,7 +24749,7 @@
    "minutes": 367,
    "ownership": 0.1,
    "xpts_total": 1.128,
-   "xpts_prev": 1.215,
+   "xpts_prev": 1.128,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.786,
@@ -24822,7 +24822,7 @@
    "minutes": 278,
    "ownership": 0.2,
    "xpts_total": 1.1,
-   "xpts_prev": 1.185,
+   "xpts_prev": 1.1,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.643,
@@ -24896,7 +24896,7 @@
    "minutes": 380,
    "ownership": 0.1,
    "xpts_total": 1.096,
-   "xpts_prev": 1.18,
+   "xpts_prev": 1.096,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.714,
@@ -24971,7 +24971,7 @@
    "minutes": 352,
    "ownership": 0.8,
    "xpts_total": 1.089,
-   "xpts_prev": 1.173,
+   "xpts_prev": 1.089,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.714,
@@ -25045,7 +25045,7 @@
    "minutes": 313,
    "ownership": 2.8,
    "xpts_total": 1.088,
-   "xpts_prev": 1.172,
+   "xpts_prev": 1.088,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 0.5,
@@ -25117,7 +25117,7 @@
    "minutes": 203,
    "ownership": 0.3,
    "xpts_total": 1.067,
-   "xpts_prev": 1.149,
+   "xpts_prev": 1.067,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.714,
@@ -25187,7 +25187,7 @@
    "minutes": 360,
    "ownership": 0.4,
    "xpts_total": 1.066,
-   "xpts_prev": 1.148,
+   "xpts_prev": 1.066,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.571,
@@ -25259,7 +25259,7 @@
    "minutes": 128,
    "ownership": 0,
    "xpts_total": 1.049,
-   "xpts_prev": 1.129,
+   "xpts_prev": 1.049,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.5,
@@ -25331,7 +25331,7 @@
    "minutes": 231,
    "ownership": 0.7,
    "xpts_total": 1.045,
-   "xpts_prev": 1.126,
+   "xpts_prev": 1.045,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.643,
@@ -25403,7 +25403,7 @@
    "minutes": 183,
    "ownership": 0.1,
    "xpts_total": 1.037,
-   "xpts_prev": 1.117,
+   "xpts_prev": 1.037,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.5,
@@ -25477,7 +25477,7 @@
    "minutes": 276,
    "ownership": 0,
    "xpts_total": 1.021,
-   "xpts_prev": 1.1,
+   "xpts_prev": 1.021,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.643,
@@ -25551,7 +25551,7 @@
    "minutes": 321,
    "ownership": 0,
    "xpts_total": 1,
-   "xpts_prev": 1.076,
+   "xpts_prev": 1,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.643,
@@ -25626,7 +25626,7 @@
    "minutes": 355,
    "ownership": 0.3,
    "xpts_total": 0.993,
-   "xpts_prev": 1.069,
+   "xpts_prev": 0.993,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.643,
@@ -25700,7 +25700,7 @@
    "minutes": 323,
    "ownership": 0.6,
    "xpts_total": 0.987,
-   "xpts_prev": 1.063,
+   "xpts_prev": 0.987,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.714,
@@ -25774,7 +25774,7 @@
    "minutes": 316,
    "ownership": 0.6,
    "xpts_total": 0.983,
-   "xpts_prev": 1.058,
+   "xpts_prev": 0.983,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.643,
@@ -25846,7 +25846,7 @@
    "minutes": 102,
    "ownership": 0,
    "xpts_total": 0.979,
-   "xpts_prev": 1.055,
+   "xpts_prev": 0.979,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.5,
@@ -25918,7 +25918,7 @@
    "minutes": 133,
    "ownership": 0,
    "xpts_total": 0.931,
-   "xpts_prev": 1.002,
+   "xpts_prev": 0.931,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.643,
@@ -25991,7 +25991,7 @@
    "minutes": 328,
    "ownership": 0.1,
    "xpts_total": 0.931,
-   "xpts_prev": 1.002,
+   "xpts_prev": 0.931,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.643,
@@ -26047,14 +26047,14 @@
    "name": "Amenda",
    "team": "COV",
    "position": "DEF",
-   "price": 3.9,
+   "price": 3.8,
    "matches_considered": 4,
    "hit_rate": 0.1459265890778872,
    "mean_actions": 6,
    "near_miss_rate": 0.5,
    "consistency": 0.5750817072006014,
    "defcon_xpts": 0.2918531781557744,
-   "value_per_million": 0.07483414824507036,
+   "value_per_million": 0.0768034679357301,
    "last5_actions": [
     9,
     4,
@@ -26066,8 +26066,8 @@
    "minutes": 360,
    "ownership": 0.4,
    "xpts_total": 0.9,
-   "xpts_prev": 0.969,
-   "price_change": 0,
+   "xpts_prev": 0.9,
+   "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 0.571,
     "goals": 0.036,
@@ -26140,7 +26140,7 @@
    "minutes": 255,
    "ownership": 0.5,
    "xpts_total": 0.892,
-   "xpts_prev": 0.96,
+   "xpts_prev": 0.892,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.714,
@@ -26212,7 +26212,7 @@
    "minutes": 215,
    "ownership": 0.8,
    "xpts_total": 0.89,
-   "xpts_prev": 0.959,
+   "xpts_prev": 0.89,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.571,
@@ -26286,7 +26286,7 @@
    "minutes": 305,
    "ownership": 0,
    "xpts_total": 0.888,
-   "xpts_prev": 0.956,
+   "xpts_prev": 0.888,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.571,
@@ -26358,7 +26358,7 @@
    "minutes": 143,
    "ownership": 0.5,
    "xpts_total": 0.865,
-   "xpts_prev": 0.932,
+   "xpts_prev": 0.865,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 0.429,
@@ -26431,7 +26431,7 @@
    "minutes": 259,
    "ownership": 0.1,
    "xpts_total": 0.846,
-   "xpts_prev": 0.911,
+   "xpts_prev": 0.846,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.5,
@@ -26503,7 +26503,7 @@
    "minutes": 161,
    "ownership": 0,
    "xpts_total": 0.814,
-   "xpts_prev": 0.877,
+   "xpts_prev": 0.814,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.429,
@@ -26575,7 +26575,7 @@
    "minutes": 131,
    "ownership": 0.1,
    "xpts_total": 0.812,
-   "xpts_prev": 0.875,
+   "xpts_prev": 0.812,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.5,
@@ -26648,7 +26648,7 @@
    "minutes": 241,
    "ownership": 0.7,
    "xpts_total": 0.787,
-   "xpts_prev": 0.848,
+   "xpts_prev": 0.787,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.429,
@@ -26720,7 +26720,7 @@
    "minutes": 145,
    "ownership": 0.2,
    "xpts_total": 0.785,
-   "xpts_prev": 0.845,
+   "xpts_prev": 0.785,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.357,
@@ -26794,7 +26794,7 @@
    "minutes": 256,
    "ownership": 0.1,
    "xpts_total": 0.783,
-   "xpts_prev": 0.843,
+   "xpts_prev": 0.783,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.357,
@@ -26866,7 +26866,7 @@
    "minutes": 158,
    "ownership": 0,
    "xpts_total": 0.76,
-   "xpts_prev": 0.819,
+   "xpts_prev": 0.76,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.357,
@@ -26939,7 +26939,7 @@
    "minutes": 218,
    "ownership": 0.4,
    "xpts_total": 0.727,
-   "xpts_prev": 0.783,
+   "xpts_prev": 0.727,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.5,
@@ -27011,7 +27011,7 @@
    "minutes": 137,
    "ownership": 0.1,
    "xpts_total": 0.718,
-   "xpts_prev": 0.773,
+   "xpts_prev": 0.718,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.429,
@@ -27081,9 +27081,9 @@
    "code": 201895,
    "team_code": 56,
    "minutes": 209,
-   "ownership": 0.2,
+   "ownership": 0.1,
    "xpts_total": 0.711,
-   "xpts_prev": 0.766,
+   "xpts_prev": 0.711,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.357,
@@ -27155,7 +27155,7 @@
    "minutes": 146,
    "ownership": 0,
    "xpts_total": 0.686,
-   "xpts_prev": 0.738,
+   "xpts_prev": 0.686,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.357,
@@ -27228,7 +27228,7 @@
    "minutes": 232,
    "ownership": 0.1,
    "xpts_total": 0.686,
-   "xpts_prev": 0.739,
+   "xpts_prev": 0.686,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.429,
@@ -27300,7 +27300,7 @@
    "minutes": 215,
    "ownership": 0.1,
    "xpts_total": 0.662,
-   "xpts_prev": 0.713,
+   "xpts_prev": 0.662,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.429,
@@ -27370,7 +27370,7 @@
    "minutes": 285,
    "ownership": 0.2,
    "xpts_total": 0.661,
-   "xpts_prev": 0.712,
+   "xpts_prev": 0.661,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.5,
@@ -27442,7 +27442,7 @@
    "minutes": 161,
    "ownership": 0.1,
    "xpts_total": 0.645,
-   "xpts_prev": 0.695,
+   "xpts_prev": 0.645,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.429,
@@ -27514,7 +27514,7 @@
    "minutes": 189,
    "ownership": 0.2,
    "xpts_total": 0.598,
-   "xpts_prev": 0.644,
+   "xpts_prev": 0.598,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.357,
@@ -27587,7 +27587,7 @@
    "minutes": 190,
    "ownership": 0.1,
    "xpts_total": 0.591,
-   "xpts_prev": 0.636,
+   "xpts_prev": 0.591,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.357,
@@ -27661,7 +27661,7 @@
    "minutes": 292,
    "ownership": 2.9,
    "xpts_total": 0.586,
-   "xpts_prev": 0.631,
+   "xpts_prev": 0.586,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.5,
@@ -27733,7 +27733,7 @@
    "minutes": 160,
    "ownership": 0,
    "xpts_total": 0.571,
-   "xpts_prev": 0.615,
+   "xpts_prev": 0.571,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.286,
@@ -27806,7 +27806,7 @@
    "minutes": 140,
    "ownership": 0.1,
    "xpts_total": 0.523,
-   "xpts_prev": 0.564,
+   "xpts_prev": 0.523,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.286,
@@ -27878,7 +27878,7 @@
    "minutes": 95,
    "ownership": 0.1,
    "xpts_total": 0.492,
-   "xpts_prev": 0.529,
+   "xpts_prev": 0.492,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.286,
@@ -27950,7 +27950,7 @@
    "minutes": 108,
    "ownership": 0,
    "xpts_total": 0.49,
-   "xpts_prev": 0.528,
+   "xpts_prev": 0.49,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.286,
@@ -28023,7 +28023,7 @@
    "minutes": 168,
    "ownership": 1,
    "xpts_total": 0.482,
-   "xpts_prev": 0.519,
+   "xpts_prev": 0.482,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.286,
@@ -28095,7 +28095,7 @@
    "minutes": 75,
    "ownership": 0.1,
    "xpts_total": 0.42,
-   "xpts_prev": 0.452,
+   "xpts_prev": 0.42,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.214,
@@ -28167,7 +28167,7 @@
    "minutes": 89,
    "ownership": 0,
    "xpts_total": 0.378,
-   "xpts_prev": 0.407,
+   "xpts_prev": 0.378,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.214,
@@ -28239,7 +28239,7 @@
    "minutes": 107,
    "ownership": 0.5,
    "xpts_total": 0.373,
-   "xpts_prev": 0.401,
+   "xpts_prev": 0.373,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.214,
@@ -28311,7 +28311,7 @@
    "minutes": 74,
    "ownership": 0,
    "xpts_total": 0.362,
-   "xpts_prev": 0.39,
+   "xpts_prev": 0.362,
    "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 0.214,
@@ -28381,7 +28381,7 @@
    "minutes": 90,
    "ownership": 0.1,
    "xpts_total": 0.306,
-   "xpts_prev": 0.329,
+   "xpts_prev": 0.306,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.143,
@@ -28453,7 +28453,7 @@
    "minutes": 90,
    "ownership": 0.9,
    "xpts_total": 0.282,
-   "xpts_prev": 0.304,
+   "xpts_prev": 0.282,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.143,
@@ -28525,7 +28525,7 @@
    "minutes": 90,
    "ownership": 0,
    "xpts_total": 0.282,
-   "xpts_prev": 0.304,
+   "xpts_prev": 0.282,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.143,
@@ -28597,7 +28597,7 @@
    "minutes": 67,
    "ownership": 0.5,
    "xpts_total": 0.278,
-   "xpts_prev": 0.299,
+   "xpts_prev": 0.278,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.143,
@@ -28669,7 +28669,7 @@
    "minutes": 72,
    "ownership": 0,
    "xpts_total": 0.255,
-   "xpts_prev": 0.274,
+   "xpts_prev": 0.255,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.143,
@@ -28739,7 +28739,7 @@
    "minutes": 90,
    "ownership": 0.5,
    "xpts_total": 0.204,
-   "xpts_prev": 0.22,
+   "xpts_prev": 0.204,
    "price_change": 0,
    "xpts_breakdown": {
     "appearance": 0.143,
