@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "gw": 14,
- "generated_at": "2026-12-08T18:09:11.457Z",
+ "generated_at": "2026-12-09T03:41:33.995Z",
  "calendar": {
   "gw": 14,
   "gw_finished": true,
@@ -187,7 +187,7 @@
    "code": 201666,
    "team_code": 4,
    "minutes": 1246,
-   "ownership": 21.6,
+   "ownership": 21.7,
    "xpts_total": 5.485,
    "xpts_prev": 5.485,
    "price_change": 0.1,
@@ -719,7 +719,7 @@
    "code": 201658,
    "team_code": 91,
    "minutes": 1123,
-   "ownership": 37.9,
+   "ownership": 37.8,
    "xpts_total": 4.778,
    "xpts_prev": 4.778,
    "price_change": 0,
@@ -1023,7 +1023,7 @@
    "code": 517052,
    "team_code": 7,
    "minutes": 1008,
-   "ownership": 33.2,
+   "ownership": 33.1,
    "xpts_total": 4.503,
    "xpts_prev": 4.503,
    "price_change": -0.1,
@@ -1397,7 +1397,7 @@
    "code": 444102,
    "team_code": 91,
    "minutes": 1179,
-   "ownership": 31.7,
+   "ownership": 31.6,
    "xpts_total": 4.439,
    "xpts_prev": 4.439,
    "price_change": 0,
@@ -1473,7 +1473,7 @@
    "code": 222531,
    "team_code": 17,
    "minutes": 1170,
-   "ownership": 14.2,
+   "ownership": 14.3,
    "xpts_total": 4.426,
    "xpts_prev": 4.426,
    "price_change": 0.1,
@@ -2425,14 +2425,14 @@
    "name": "Lewis-Potter",
    "team": "BRE",
    "position": "MID",
-   "price": 5.5,
+   "price": 5.6,
    "matches_considered": 12,
    "hit_rate": 0.035772690106295996,
    "mean_actions": 7.666666666666667,
    "near_miss_rate": 0.3333333333333333,
    "consistency": 0.6834734830747601,
    "defcon_xpts": 0.07154538021259199,
-   "value_per_million": 0.013008250947743999,
+   "value_per_million": 0.01277596075224857,
    "last5_actions": [
     10,
     5,
@@ -2446,7 +2446,7 @@
    "ownership": 2.4,
    "xpts_total": 4.103,
    "xpts_prev": 4.103,
-   "price_change": 0,
+   "price_change": 0.1,
    "xpts_breakdown": {
     "appearance": 1.837,
     "goals": 1.208,
@@ -2595,7 +2595,7 @@
    "code": 191866,
    "team_code": 94,
    "minutes": 1260,
-   "ownership": 5.2,
+   "ownership": 5.3,
    "xpts_total": 4.052,
    "xpts_prev": 4.052,
    "price_change": 0,
@@ -2817,7 +2817,7 @@
    "code": 489639,
    "team_code": 36,
    "minutes": 1260,
-   "ownership": 26.7,
+   "ownership": 26.8,
    "xpts_total": 3.983,
    "xpts_prev": 3.983,
    "price_change": 0,
@@ -3717,7 +3717,7 @@
    "code": 606702,
    "team_code": 14,
    "minutes": 1222,
-   "ownership": 7.3,
+   "ownership": 7.4,
    "xpts_total": 3.769,
    "xpts_prev": 3.769,
    "price_change": 0,
@@ -3945,7 +3945,7 @@
    "code": 577725,
    "team_code": 54,
    "minutes": 1063,
-   "ownership": 2,
+   "ownership": 1.9,
    "xpts_total": 3.736,
    "xpts_prev": 3.736,
    "price_change": -0.1,
@@ -5555,7 +5555,7 @@
      "difficulty": 4
     }
    ],
-   "status": "d"
+   "status": "a"
   },
   {
    "rank": 75,
@@ -7024,7 +7024,7 @@
    "code": 466075,
    "team_code": 3,
    "minutes": 962,
-   "ownership": 41.8,
+   "ownership": 41.7,
    "xpts_total": 3.323,
    "xpts_prev": 3.323,
    "price_change": 0,
@@ -7708,7 +7708,7 @@
    "code": 435997,
    "team_code": 2,
    "minutes": 735,
-   "ownership": 2.5,
+   "ownership": 2.4,
    "xpts_total": 3.26,
    "xpts_prev": 3.26,
    "price_change": 0,
@@ -11945,7 +11945,7 @@
    "code": 486672,
    "team_code": 8,
    "minutes": 731,
-   "ownership": 1.1,
+   "ownership": 1.2,
    "xpts_total": 2.689,
    "xpts_prev": 2.689,
    "price_change": 0,
@@ -15475,7 +15475,7 @@
      "difficulty": 4
     }
    ],
-   "status": "d"
+   "status": "a"
   },
   {
    "rank": 206,
@@ -22594,14 +22594,14 @@
    "name": "Mings",
    "team": "AVL",
    "position": "DEF",
-   "price": 4.5,
+   "price": 4.4,
    "matches_considered": 5,
    "hit_rate": 0.24082363473589974,
    "mean_actions": 7.6,
    "near_miss_rate": 0.2,
    "consistency": 0.613238461665814,
    "defcon_xpts": 0.4816472694717995,
-   "value_per_million": 0.10703272654928878,
+   "value_per_million": 0.10946528851631805,
    "last5_actions": [
     5,
     5,
@@ -22615,7 +22615,7 @@
    "ownership": 0.3,
    "xpts_total": 1.393,
    "xpts_prev": 1.393,
-   "price_change": 0,
+   "price_change": -0.1,
    "xpts_breakdown": {
     "appearance": 0.714,
     "goals": 0.04,
@@ -22662,7 +22662,7 @@
      "difficulty": 4
     }
    ],
-   "status": "d"
+   "status": "a"
   },
   {
    "rank": 302,
