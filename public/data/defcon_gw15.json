@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "gw": 15,
- "generated_at": "2026-12-17T12:53:27.111Z",
+ "generated_at": "2026-12-17T21:59:18.088Z",
  "calendar": {
   "gw": 15,
   "gw_finished": true,
@@ -35,7 +35,7 @@
    "code": 60307,
    "team_code": 36,
    "minutes": 1330,
-   "ownership": 48.8,
+   "ownership": 48.9,
    "xpts_total": 6.318,
    "xpts_prev": 6.318,
    "price_change": 0,
@@ -263,7 +263,7 @@
    "code": 444102,
    "team_code": 91,
    "minutes": 1250,
-   "ownership": 31.5,
+   "ownership": 31.7,
    "xpts_total": 5.609,
    "xpts_prev": 5.609,
    "price_change": -0.1,
@@ -415,7 +415,7 @@
    "code": 463981,
    "team_code": 91,
    "minutes": 1350,
-   "ownership": 11.5,
+   "ownership": 11.7,
    "xpts_total": 5.403,
    "xpts_prev": 5.403,
    "price_change": 0.1,
@@ -491,7 +491,7 @@
    "code": 494595,
    "team_code": 14,
    "minutes": 1231,
-   "ownership": 36.5,
+   "ownership": 36.6,
    "xpts_total": 5.204,
    "xpts_prev": 5.204,
    "price_change": 0.1,
@@ -567,7 +567,7 @@
    "code": 177815,
    "team_code": 2,
    "minutes": 1299,
-   "ownership": 27.1,
+   "ownership": 27,
    "xpts_total": 5.143,
    "xpts_prev": 5.143,
    "price_change": 0.1,
@@ -617,7 +617,7 @@
      "difficulty": 4
     }
    ],
-   "status": "a"
+   "status": "d"
   },
   {
    "rank": 9,
@@ -643,7 +643,7 @@
    "code": 184029,
    "team_code": 3,
    "minutes": 1211,
-   "ownership": 16.8,
+   "ownership": 17.1,
    "xpts_total": 5.099,
    "xpts_prev": 5.099,
    "price_change": 0.1,
@@ -719,7 +719,7 @@
    "code": 219168,
    "team_code": 14,
    "minutes": 1153,
-   "ownership": 26.3,
+   "ownership": 26.1,
    "xpts_total": 4.958,
    "xpts_prev": 4.958,
    "price_change": -0.1,
@@ -795,7 +795,7 @@
    "code": 247632,
    "team_code": 8,
    "minutes": 1116,
-   "ownership": 4.6,
+   "ownership": 4.7,
    "xpts_total": 4.852,
    "xpts_prev": 4.852,
    "price_change": 0,
@@ -865,7 +865,7 @@
    "code": 432720,
    "team_code": 2,
    "minutes": 1350,
-   "ownership": 10.6,
+   "ownership": 10.7,
    "xpts_total": 4.836,
    "xpts_prev": 4.836,
    "price_change": 0,
@@ -941,7 +941,7 @@
    "code": 244850,
    "team_code": 8,
    "minutes": 1330,
-   "ownership": 41.2,
+   "ownership": 41.3,
    "xpts_total": 4.832,
    "xpts_prev": 4.832,
    "price_change": 0,
@@ -1017,7 +1017,7 @@
    "code": 610799,
    "team_code": 36,
    "minutes": 1290,
-   "ownership": 13.9,
+   "ownership": 14,
    "xpts_total": 4.826,
    "xpts_prev": 4.826,
    "price_change": 0,
@@ -1093,7 +1093,7 @@
    "code": 522047,
    "team_code": 2,
    "minutes": 1350,
-   "ownership": 13.4,
+   "ownership": 13.6,
    "xpts_total": 4.814,
    "xpts_prev": 4.814,
    "price_change": 0.1,
@@ -1397,7 +1397,7 @@
    "code": 517052,
    "team_code": 7,
    "minutes": 1098,
-   "ownership": 31.6,
+   "ownership": 31.5,
    "xpts_total": 4.683,
    "xpts_prev": 4.683,
    "price_change": 0,
@@ -1853,7 +1853,7 @@
    "code": 201666,
    "team_code": 4,
    "minutes": 1321,
-   "ownership": 24,
+   "ownership": 23.9,
    "xpts_total": 4.507,
    "xpts_prev": 4.507,
    "price_change": 0.1,
@@ -1923,7 +1923,7 @@
    "code": 489639,
    "team_code": 36,
    "minutes": 1350,
-   "ownership": 27.7,
+   "ownership": 27.8,
    "xpts_total": 4.49,
    "xpts_prev": 4.49,
    "price_change": 0,
@@ -1999,7 +1999,7 @@
    "code": 249231,
    "team_code": 94,
    "minutes": 1155,
-   "ownership": 3.4,
+   "ownership": 3.5,
    "xpts_total": 4.465,
    "xpts_prev": 4.465,
    "price_change": 0,
@@ -2075,7 +2075,7 @@
    "code": 222531,
    "team_code": 17,
    "minutes": 1260,
-   "ownership": 16.1,
+   "ownership": 16,
    "xpts_total": 4.435,
    "xpts_prev": 4.435,
    "price_change": 0,
@@ -2201,7 +2201,7 @@
      "difficulty": 4
     }
    ],
-   "status": "a"
+   "status": "d"
   },
   {
    "rank": 30,
@@ -2823,7 +2823,7 @@
    "code": 141746,
    "team_code": 1,
    "minutes": 1260,
-   "ownership": 20.6,
+   "ownership": 20.5,
    "xpts_total": 4.12,
    "xpts_prev": 4.12,
    "price_change": 0.1,
@@ -2949,7 +2949,7 @@
      "difficulty": 3
     }
    ],
-   "status": "d"
+   "status": "i"
   },
   {
    "rank": 40,
@@ -3127,7 +3127,7 @@
    "code": 575476,
    "team_code": 17,
    "minutes": 1349,
-   "ownership": 2,
+   "ownership": 1.9,
    "xpts_total": 4.022,
    "xpts_prev": 4.022,
    "price_change": 0,
@@ -3279,7 +3279,7 @@
    "code": 199798,
    "team_code": 3,
    "minutes": 1001,
-   "ownership": 18.4,
+   "ownership": 18.3,
    "xpts_total": 4,
    "xpts_prev": 4,
    "price_change": -0.1,
@@ -3507,7 +3507,7 @@
    "code": 487676,
    "team_code": 56,
    "minutes": 1090,
-   "ownership": 2,
+   "ownership": 2.1,
    "xpts_total": 3.894,
    "xpts_prev": 3.894,
    "price_change": 0,
@@ -3577,7 +3577,7 @@
    "code": 200720,
    "team_code": 94,
    "minutes": 1350,
-   "ownership": 6.4,
+   "ownership": 6.5,
    "xpts_total": 3.872,
    "xpts_prev": 3.872,
    "price_change": 0,
@@ -4325,7 +4325,7 @@
    "code": 513418,
    "team_code": 94,
    "minutes": 980,
-   "ownership": 7.3,
+   "ownership": 7.2,
    "xpts_total": 3.721,
    "xpts_prev": 3.721,
    "price_change": -0.1,
@@ -5377,7 +5377,7 @@
    "code": 466052,
    "team_code": 43,
    "minutes": 603,
-   "ownership": 19.1,
+   "ownership": 19,
    "xpts_total": 3.554,
    "xpts_prev": 3.554,
    "price_change": 0,
@@ -5605,7 +5605,7 @@
    "code": 430871,
    "team_code": 1,
    "minutes": 872,
-   "ownership": 6.1,
+   "ownership": 6,
    "xpts_total": 3.534,
    "xpts_prev": 3.534,
    "price_change": 0,
@@ -6131,7 +6131,7 @@
    "code": 446008,
    "team_code": 1,
    "minutes": 1168,
-   "ownership": 12.2,
+   "ownership": 12.1,
    "xpts_total": 3.46,
    "xpts_prev": 3.46,
    "price_change": 0,
@@ -6359,7 +6359,7 @@
    "code": 463034,
    "team_code": 17,
    "minutes": 993,
-   "ownership": 1.5,
+   "ownership": 1.6,
    "xpts_total": 3.453,
    "xpts_prev": 3.453,
    "price_change": 0,
@@ -6967,7 +6967,7 @@
    "code": 469142,
    "team_code": 6,
    "minutes": 1215,
-   "ownership": 22.6,
+   "ownership": 22.4,
    "xpts_total": 3.341,
    "xpts_prev": 3.341,
    "price_change": 0,
@@ -7265,7 +7265,7 @@
    "code": 97032,
    "team_code": 14,
    "minutes": 1260,
-   "ownership": 13.6,
+   "ownership": 13.5,
    "xpts_total": 3.319,
    "xpts_prev": 3.319,
    "price_change": 0,
@@ -7834,7 +7834,7 @@
      "difficulty": 4
     }
    ],
-   "status": "a"
+   "status": "d"
   },
   {
    "rank": 105,
@@ -7860,7 +7860,7 @@
    "code": 577725,
    "team_code": 54,
    "minutes": 1063,
-   "ownership": 1.4,
+   "ownership": 1.3,
    "xpts_total": 3.207,
    "xpts_prev": 3.207,
    "price_change": 0,
@@ -7936,7 +7936,7 @@
    "code": 146426,
    "team_code": 88,
    "minutes": 1301,
-   "ownership": 11.9,
+   "ownership": 12,
    "xpts_total": 3.199,
    "xpts_prev": 3.199,
    "price_change": 0,
@@ -9114,7 +9114,7 @@
      "difficulty": 2
     }
    ],
-   "status": "d"
+   "status": "a"
   },
   {
    "rank": 122,
@@ -10046,7 +10046,7 @@
    "code": 485055,
    "team_code": 6,
    "minutes": 1350,
-   "ownership": 17.1,
+   "ownership": 17,
    "xpts_total": 2.954,
    "xpts_prev": 2.954,
    "price_change": 0,
@@ -10426,7 +10426,7 @@
    "code": 231416,
    "team_code": 36,
    "minutes": 829,
-   "ownership": 1.2,
+   "ownership": 1.3,
    "xpts_total": 2.885,
    "xpts_prev": 2.885,
    "price_change": 0,
@@ -10856,7 +10856,7 @@
      "difficulty": 2
     }
    ],
-   "status": "i"
+   "status": "d"
   },
   {
    "rank": 145,
@@ -11414,7 +11414,7 @@
    "code": 460842,
    "team_code": 6,
    "minutes": 922,
-   "ownership": 1.6,
+   "ownership": 1.5,
    "xpts_total": 2.778,
    "xpts_prev": 2.778,
    "price_change": 0,
@@ -11636,7 +11636,7 @@
    "code": 448089,
    "team_code": 7,
    "minutes": 694,
-   "ownership": 0.2,
+   "ownership": 0.1,
    "xpts_total": 2.723,
    "xpts_prev": 2.723,
    "price_change": 0,
@@ -12092,7 +12092,7 @@
    "code": 219924,
    "team_code": 40,
    "minutes": 1305,
-   "ownership": 8.5,
+   "ownership": 8.4,
    "xpts_total": 2.667,
    "xpts_prev": 2.667,
    "price_change": 0,
@@ -14587,7 +14587,7 @@
    "code": 231747,
    "team_code": 31,
    "minutes": 399,
-   "ownership": 3.2,
+   "ownership": 3.3,
    "xpts_total": 2.376,
    "xpts_prev": 2.376,
    "price_change": 0.1,
@@ -20811,7 +20811,7 @@
      "difficulty": 2
     }
    ],
-   "status": "d"
+   "status": "i"
   },
   {
    "rank": 277,
@@ -23564,7 +23564,7 @@
      "difficulty": 3
     }
    ],
-   "status": "i"
+   "status": "d"
   },
   {
    "rank": 314,
@@ -27831,7 +27831,7 @@
    "code": 462424,
    "team_code": 3,
    "minutes": 180,
-   "ownership": 1.2,
+   "ownership": 1.3,
    "xpts_total": 0.578,
    "xpts_prev": 0.578,
    "price_change": 0,
@@ -28701,7 +28701,7 @@
    "code": 176420,
    "team_code": 40,
    "minutes": 107,
-   "ownership": 0.5,
+   "ownership": 0.4,
    "xpts_total": 0.311,
    "xpts_prev": 0.311,
    "price_change": 0,
